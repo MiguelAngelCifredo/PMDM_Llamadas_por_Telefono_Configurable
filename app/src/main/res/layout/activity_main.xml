@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.gridlayout.widget.GridLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp"
+    android:background="#FFFFFF"
+    app:columnCount="2"
+    app:rowCount="3">
+
+    <ImageButton
+        android:id="@+id/contacto0"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/contacto0"
+        android:background="?attr/selectableItemBackground"
+        app:layout_columnWeight="1"
+        app:layout_rowWeight="1" />
+
+    <ImageButton
+        android:id="@+id/contacto1"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/contacto1"
+        android:background="?attr/selectableItemBackground"
+        app:layout_columnWeight="1"
+        app:layout_rowWeight="1" />
+
+    <ImageButton
+        android:id="@+id/contacto2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/contacto2"
+        android:background="?attr/selectableItemBackground"
+        app:layout_columnWeight="1"
+        app:layout_rowWeight="1" />
+
+    <ImageButton
+        android:id="@+id/contacto3"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/contacto3"
+        android:background="?attr/selectableItemBackground"
+        app:layout_columnWeight="1"
+        app:layout_rowWeight="1" />
+
+    <ImageButton
+        android:id="@+id/contacto4"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/contacto4"
+        android:background="?attr/selectableItemBackground"
+        app:layout_columnWeight="1"
+        app:layout_rowWeight="1" />
+
+    <ImageButton
+        android:id="@+id/contacto5"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="4dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/contacto5"
+        android:background="?attr/selectableItemBackground"
+        app:layout_columnWeight="1"
+        app:layout_rowWeight="1" />
+
+</androidx.gridlayout.widget.GridLayout>
