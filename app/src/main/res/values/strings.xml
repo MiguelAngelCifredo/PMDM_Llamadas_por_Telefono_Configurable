@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Llamar</string>
+    <string name="configuracion">Configuración</string>
+    <string name="enter_phone">Teléfono</string>
+    <string name="borrar_imagen">Borrar imagen</string>
+    <string name="guardar">Guardar</string>
+    <string name="tit_ToolbarSettings">Configurar Contactos</string>
+    <string name="tit_ToolbarMain">" "</string>
 </resources>

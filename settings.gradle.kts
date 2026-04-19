@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Llamadas por teléfono"
+rootProject.name = "Llamadas por teléfono configurable"
 include(":app")
